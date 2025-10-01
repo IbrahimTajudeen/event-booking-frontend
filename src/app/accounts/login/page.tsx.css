@@ -1,0 +1,8 @@
+fieldset {
+    transition-duration: 1s;
+}
+
+fieldset:focus-within > legend{
+    transition-duration: .2s;
+    top: -15px;
+}
