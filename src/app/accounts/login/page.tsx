@@ -36,12 +36,12 @@ export default function Login(){
             
             <form onSubmit={handleSubmit} className="p-[50px] md:w-1/3 sm:w-1/2 shadow-2xl bg-white border-y-indigo-200 rounded-2xl">
                 <h1 className='text-center p-5 mb-3 md:text-3xl uppercase sm:text-2xl'>Sign in to your account</h1>
-                <fieldset className="border-2 mb-5 rounded-2xl focus-within:border-green-500 group focus-within:first:text-green-500 overflow-hidden">
+                <fieldset className="border-2 mb-5 rounded-[10px] focus-within:border-green-500 group focus-within:first:text-green-500 overflow-hidden">
                     <legend className="ml-7 p-0 m-0 text-[1.2em] bg-white text-black group-focus-within:first:text-green-500">Email:</legend>
                     <input value={email} onChange={(e) => setEmail(e.target.value)} type="email" className="py-2 px-5 border-0 outline-0 text-[1.2em] block w-full placeholder:text-gray-400" placeholder='Enter email eg: example@mail.com' required />
                 </fieldset>
 
-                <fieldset className="border-2 mb-4 rounded-2xl focus-within:border-green-500 group focus-within:first:text-green-500 overflow-hidden">
+                <fieldset className="border-2 mb-4 rounded-[10px] focus-within:border-green-500 group focus-within:first:text-green-500 overflow-hidden">
                     <legend className="ml-7 p-0 m-0 text-[1.2em] bg-white text-black group-focus-within:first:text-green-500">Password:</legend>
                     <input value={password} onChange={(e) => setPassword(e.target.value)} type="password" className="py-2 px-5 border-0 outline-0 text-[1.2em] block w-full" placeholder='Enter password eg: *********' required />
                 </fieldset>
@@ -51,7 +51,7 @@ export default function Login(){
                 
             </form>
 
-            {message && <p className="text-sm text-gray-600 bottom-0">{message}</p>}
+            {message && <p className="p-2 border-grey-300 rounded-[10px] text-sm text-gray-600 bottom-0">{message}</p>}
 
         </div>
     );
